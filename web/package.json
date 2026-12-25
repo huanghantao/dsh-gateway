@@ -16,6 +16,6 @@
     "test": "node --test --enable-source-maps \"test/*.test.js\""
   },
   "devDependencies": {
-    "typescript": "6.0.3"
+    "typescript": "7.1.2"
   }
 }
